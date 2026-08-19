@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito&display=swap');
+
+body{
+    font-family:Arial, verdana, tahoma, Verdana, sans-serif;
+    font-size: 18px;
+    margin: 0;
+}
+
+div#interface{
+    width: 1300px;
+    margin: 0 auto;
+}
+
+/* start header */
+.logo{
+    float: left;
+    width: 100px;
+}
+
+.titulo{
+    float: right;
+    width: 1200px;
+    text-align: center;
+}
+
+.titulo h1{
+    color: black;
+    font-style: none;
+    float: left;
+    font-size: 50px;
+    margin: 0;
+    font-family: 'Nunito', arial;
+}
+
+
+.titulo h2{
+    float: right;
+    font-size: 35px;
+    color: #333;
+    margin: 0;
+    padding-top: 15px;
+}
+
+.navbar{
+    background-color: palevioletred;
+}
+
+.navbar ul{
+    margin: 0;
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+}
+
+.navbar li{
+    display: inline;
+}
+
+.navbar a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px 11px;
+}
+
+.navbar a:hover{
+    background-color:#333;
+}
+
+
+
+/* start rodape */
+.rodape{
+    clear: both;
+    background-color: palevioletred;
+    height: 110px;
+    padding: 25px 100px;
+}
+
+
+
+.copy{
+    float: right;
+    text-align: center;
+}
+
+.copy h2{
+    font-family: 'Nunito', arial;
+    font-style: italic;
+}

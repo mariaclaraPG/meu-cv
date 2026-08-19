@@ -1,0 +1,58 @@
+
+
+.titulos{
+    position: absolute;
+    bottom: -100px;
+    left: 25px;
+    background-color: #fff;
+    width: 700px;
+    padding: 10px;
+}
+
+.titulos h3{
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 0;
+}
+
+.titulos h2{
+    font-weight: normal;
+}
+
+.padrao{
+    margin-top: 100px;
+}
+
+table, td, th{
+    border: 1px solid #000;
+    border-spacing: 0;
+}
+
+table{
+    margin: 0 auto 25px;
+    width: 900px;
+}
+
+/* td{border: 1px solid #000;} */
+
+td, th{
+    padding: 10px;
+}
+
+th{font-size: 25px;}
+
+table img{
+    width: 100%;
+}
+
+table a{
+    text-decoration: none;
+    font-weight: bold;
+    color: #2d8f0d;
+}
+
+.ce{
+    background-color: #555;
+    color: #fff;
+    text-align: right;
+}
